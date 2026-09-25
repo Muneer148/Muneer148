@@ -4,6 +4,8 @@
 
 I build things to understand how they work — from Python data pipelines and machine-learning experiments to local-first AI systems. I care about understanding the implementation, testing what I build, and being honest about what I am still learning.
 
+[**Portfolio ↗**](https://muneer148.github.io/portfolio/) · [**GitHub ↗**](https://github.com/Muneer148) · [**Hugging Face ↗**](https://huggingface.co/Muneeru26)
+
 ## What I'm building
 
 - **Software & systems** — Python applications, APIs, automation, and engineering fundamentals
@@ -17,7 +19,7 @@ I build things to understand how they work — from Python data pipelines and ma
 A local-first, action-capable personal AI assistant using Ollama/Qwen with structured tool routing, human approval, validation, verification, and rollback-oriented execution.
 
 ### [Depression Detection](https://github.com/Muneer148/Depression_Detection_App)
-A research/learning prototype exploring multimodal classification using text, image, and audio representations. [Hugging Face demo](https://huggingface.co/spaces/Muneeru26/Depression_Detection)
+A research/learning prototype exploring multimodal classification using text, image, and audio representations. [Hugging Face demo ↗](https://huggingface.co/spaces/Muneeru26/Depression_Detection)
 
 ### [TrendPulse](https://github.com/Muneer148/Trendpulse-Muneer)
 A Python data pipeline that collects live cryptocurrency trend data through CoinGecko, processes it with pandas, and visualizes market changes with Matplotlib.
@@ -44,9 +46,10 @@ I use AI tools as development leverage, but I do not treat generated code as pro
 
 ## Find me
 
+- **Portfolio:** https://muneer148.github.io/portfolio/
 - **GitHub:** https://github.com/Muneer148
 - **Hugging Face:** https://huggingface.co/Muneeru26
-- **Portfolio:** coming soon
+- **Email:** muneeru506@gmail.com
 
 ---
 
