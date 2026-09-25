@@ -9,28 +9,30 @@ I build things to understand how they work — from Python data pipelines and ma
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://huggingface.co/Muneeru26"><strong>🤗 Hugging Face</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/Muneer148"><strong>💻 GitHub</strong></a>
+  <a href="mailto:muneeru506@gmail.com"><strong>✉ Contact</strong></a>
 </p>
 
 ## What I'm building
 
-- **Software & systems** — Python applications, APIs, automation, and engineering fundamentals
-- **Data** — data collection, cleaning, transformation, analysis, and visualization
-- **AI / ML** — NLP, computer vision, multimodal models, and practical ML experiments
-- **AI systems** — local-first assistants, tool routing, validation, and controlled execution
+| Area | Evidence |
+| --- | --- |
+| **Software & systems** | Python applications, APIs, automation, local-first assistant architecture |
+| **Data** | Collection, cleaning, transformation, analysis and visualization |
+| **AI / ML** | NLP, computer vision, multimodal models and practical ML experiments |
+| **AI systems** | Tool routing, validation, verification and controlled execution |
 
 ## Featured work
 
-### [JARVIS](https://github.com/Muneer148/JARVIS)
+### [JARVIS](https://github.com/Muneer148/JARVIS) · AI systems
 A local-first, action-capable personal AI assistant using Ollama/Qwen with structured tool routing, human approval, validation, verification, and rollback-oriented execution.
 
-### [Depression Detection](https://github.com/Muneer148/Depression_Detection_App)
-A research/learning prototype exploring multimodal classification using text, image, and audio representations. [Hugging Face demo ↗](https://huggingface.co/spaces/Muneeru26/Depression_Detection)
+### [Depression Detection](https://github.com/Muneer148/Depression_Detection_App) · Multimodal ML
+A research/learning prototype exploring multimodal classification using text, image, and audio representations. **[Try the Hugging Face demo ↗](https://huggingface.co/spaces/Muneeru26/Depression_Detection)**
 
-### [TrendPulse](https://github.com/Muneer148/Trendpulse-Muneer)
-A Python data pipeline that collects live cryptocurrency trend data through CoinGecko, processes it with pandas, and visualizes market changes with Matplotlib.
+### [TrendPulse](https://github.com/Muneer148/Trendpulse-Muneer) · Data pipeline
+A Python pipeline that collects live cryptocurrency trend data through CoinGecko, processes it with pandas, and visualizes market changes with Matplotlib.
 
-### [AI DataPilot](https://github.com/Muneer148/AI_DataPilot)
+### [AI DataPilot](https://github.com/Muneer148/AI_DataPilot) · Data / agents
 An academic/team project exploring natural-language data analysis, data inspection, SQL generation/validation, deterministic analytics, visualization, and evidence-oriented workflows.
 
 ## More projects
@@ -42,13 +44,13 @@ An academic/team project exploring natural-language data analysis, data inspecti
 
 ## Current focus
 
-GATE CS / DA fundamentals · Python · SQL · machine-learning foundations · data engineering foundations · software engineering
+**GATE CS / DA fundamentals** · Python · SQL · machine-learning foundations · data engineering foundations · software engineering
 
-## How I learn
+## How I learn and build
 
 **Learn → Build → Test → Debug → Understand**
 
-I use AI tools as development leverage, but I do not treat generated code as proof of mastery. The goal is to understand, verify, modify, and eventually rebuild what I use.
+I use AI tools as development leverage, but I do not treat generated code as proof of mastery. The goal is to understand, verify, modify, and eventually rebuild what I use. My portfolio therefore distinguishes learning projects, academic/team work, and evolving personal systems instead of presenting everything as production experience.
 
 ## Find me
 
