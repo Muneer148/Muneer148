@@ -4,7 +4,13 @@
 
 I build things to understand how they work — from Python data pipelines and machine-learning experiments to local-first AI systems. I care about understanding the implementation, testing what I build, and being honest about what I am still learning.
 
-[**Portfolio ↗**](https://muneer148.github.io/portfolio/) · [**GitHub ↗**](https://github.com/Muneer148) · [**Hugging Face ↗**](https://huggingface.co/Muneeru26)
+<p align="center">
+  <a href="https://muneer148.github.io/portfolio/"><strong>🌐 View My Portfolio</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://huggingface.co/Muneeru26"><strong>🤗 Hugging Face</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Muneer148"><strong>💻 GitHub</strong></a>
+</p>
 
 ## What I'm building
 
