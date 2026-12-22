@@ -1,64 +1,41 @@
 # Shaik Muneeruddin
 
-**CSE (AI & ML) student building software, data systems, and practical AI experiments.**
-
-I build things to understand how they work — from Python data pipelines and machine-learning experiments to local-first AI systems. I care about understanding the implementation, testing what I build, and being honest about what I am still learning.
+**B.Tech CSE (AI & ML) · Class of 2027**  
+Building Python data pipelines, applied ML projects and tool-using AI systems.
 
 <p align="center">
-  <a href="https://muneer148.github.io/portfolio/"><strong>🌐 View My Portfolio</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://huggingface.co/Muneeru26"><strong>🤗 Hugging Face</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:muneeru506@gmail.com"><strong>✉ Contact</strong></a>
+  <a href="https://muneer148.github.io/portfolio/"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://huggingface.co/Muneeru26"><strong>Hugging Face</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:muneeru506@gmail.com"><strong>Email</strong></a>
 </p>
 
-## What I'm building
+## Featured projects
 
-| Area | Evidence |
+| Project | Focus |
 | --- | --- |
-| **Software & systems** | Python applications, APIs, automation, local-first assistant architecture |
-| **Data** | Collection, cleaning, transformation, analysis and visualization |
-| **AI / ML** | NLP, computer vision, multimodal models and practical ML experiments |
-| **AI systems** | Tool routing, validation, verification and controlled execution |
+| [AI DataPilot](https://github.com/Muneer148/AI_DataPilot) | Academic team project exploring data inspection, SQL and natural-language analytics. |
+| [Tata Play Retention & Support Copilot](https://github.com/Muneer148/tata-play-retention-support-copilot) | Academic capstone combining ETL, SQL, ML and support workflows. |
+| [JARVIS](https://github.com/Muneer148/JARVIS) | Personal local-first AI assistant; implementation work is on the [development branch](https://github.com/Muneer148/JARVIS/tree/dev/jarvis-v1). |
+| [TrendPulse](https://github.com/Muneer148/Trendpulse-Muneer) | Python pipeline for collecting, processing and visualizing CoinGecko trend data. |
 
-## Featured work
+## Additional ML projects
 
-### [JARVIS](https://github.com/Muneer148/JARVIS) · AI systems
-A local-first, action-capable personal AI assistant using Ollama/Qwen with structured tool routing, human approval, validation, verification, and rollback-oriented execution.
+- [Depression Detection](https://github.com/Muneer148/Depression_Detection_App) — multimodal classification learning prototype. [Demo](https://huggingface.co/spaces/Muneeru26/Depression_Detection)
+- [Cyberbullying Classifier](https://github.com/Muneer148/Cyberbullying-Classifier) — NLP preprocessing, TF-IDF and classical classifiers.
+- [Pet Face Classification](https://github.com/Muneer148/Pet_Face-Classification) — transfer learning with ResNet50 and TensorFlow/Keras.
+- [Salary Prediction](https://github.com/Muneer148/Salary-Prediction) — neural-network regression experiment.
 
-### [Depression Detection](https://github.com/Muneer148/Depression_Detection_App) · Multimodal ML
-A research/learning prototype exploring multimodal classification using text, image, and audio representations. **[Try the Hugging Face demo ↗](https://huggingface.co/spaces/Muneeru26/Depression_Detection)**
+## Technical focus
 
-### [TrendPulse](https://github.com/Muneer148/Trendpulse-Muneer) · Data pipeline
-A Python pipeline that collects live cryptocurrency trend data through CoinGecko, processes it with pandas, and visualizes market changes with Matplotlib.
+- **Programming & data:** Python, SQL, pandas, data cleaning and transformation
+- **Machine learning:** scikit-learn, TensorFlow/Keras, NLP and computer vision
+- **AI systems:** tool routing, structured outputs and human approval workflows
+- **Engineering:** Git, testing, APIs and reproducible project workflows
 
-### [AI DataPilot](https://github.com/Muneer148/AI_DataPilot) · Data / agents
-An academic/team project exploring natural-language data analysis, data inspection, SQL generation/validation, deterministic analytics, visualization, and evidence-oriented workflows.
+## Current learning
 
-## More projects
+GATE CS/DA fundamentals, Python and SQL practice, data engineering and software engineering.
 
-- [Cyberbullying Classifier](https://github.com/Muneer148/Cyberbullying-Classifier) — NLP preprocessing, TF-IDF, and classical text classifiers
-- [Pet Face Classification](https://github.com/Muneer148/Pet_Face-Classification) — transfer learning with ResNet50 and TensorFlow/Keras
-- [Salary Prediction](https://github.com/Muneer148/Salary-Prediction) — neural-network regression learning project
-- [Student Marks Manager](https://github.com/Muneer148/Student-Marks-Manager) — Python CRUD application with validation and file persistence
-
-## Current focus
-
-**GATE CS / DA fundamentals** · Python · SQL · machine-learning foundations · data engineering foundations · software engineering
-
-## How I learn and build
-
-**Learn → Build → Test → Debug → Understand**
-
-I use AI tools as development leverage, but I do not treat generated code as proof of mastery. The goal is to understand, verify, modify, and eventually rebuild what I use. My portfolio therefore distinguishes learning projects, academic/team work, and evolving personal systems instead of presenting everything as production experience.
-
-## Find me
-
-- **Portfolio:** https://muneer148.github.io/portfolio/
-- **GitHub:** https://github.com/Muneer148
-- **Hugging Face:** https://huggingface.co/Muneeru26
-- **Email:** muneeru506@gmail.com
-
----
-
-*Early-career engineer. Building deliberately, learning continuously.*
+I use AI-assisted development tools while working to understand, test and explain the code I build. Projects include personal experiments and academic team work; repository documentation describes their scope.
