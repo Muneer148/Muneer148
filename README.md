@@ -1,7 +1,7 @@
 # Shaik Muneeruddin
 
 **B.Tech CSE (AI & ML) · Class of 2027**  
-Building Python data pipelines, applied ML projects and tool-using AI systems.
+Building Python data pipelines, applied ML projects and tool-using AI systems. Interested in enterprise AI, data engineering and healthcare software.
 
 <p align="center">
   <a href="https://muneer148.github.io/portfolio/"><strong>Portfolio</strong></a>
@@ -15,7 +15,7 @@ Building Python data pipelines, applied ML projects and tool-using AI systems.
 
 | Project | Focus |
 | --- | --- |
-| [AI DataPilot](https://github.com/Muneer148/AI_DataPilot) | Academic team project exploring data inspection, SQL and natural-language analytics. |
+| [AI DataPilot](https://github.com/Muneer148/AI_DataPilot) | Academic team project exploring data inspection, SQL and natural-language analytics. [Development branch](https://github.com/Muneer148/AI_DataPilot/tree/feature/agent-review-mvp). |
 | [Tata Play Retention & Support Copilot](https://github.com/Muneer148/tata-play-retention-support-copilot) | Academic capstone combining ETL, SQL, ML and support workflows. |
 | [JARVIS](https://github.com/Muneer148/JARVIS) | Personal local-first AI assistant; implementation work is on the [development branch](https://github.com/Muneer148/JARVIS/tree/dev/jarvis-v1). |
 | [TrendPulse](https://github.com/Muneer148/Trendpulse-Muneer) | Python pipeline for collecting, processing and visualizing CoinGecko trend data. |
