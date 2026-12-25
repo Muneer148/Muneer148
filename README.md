@@ -15,6 +15,13 @@ I build Python-based data and AI applications, with a focus on reliable workflow
 | [JARVIS](https://github.com/Muneer148/JARVIS) | Local-first AI assistant prototype using Ollama, tool routing and user approval. [Implementation](https://github.com/Muneer148/JARVIS/tree/dev/jarvis-v1). |
 | [Tata Play Retention & Support Copilot](https://github.com/Muneer148/tata-play-retention-support-copilot) | Academic capstone covering ETL, SQL, churn modelling and a mock-LLM support workflow. |
 
+## Project evidence
+
+- [DataPilot data loader](https://github.com/Muneer148/AI_DataPilot/blob/main/src/data/loader.py) and [data-layer tests](https://github.com/Muneer148/AI_DataPilot/blob/main/tests/test_data_layer.py) — default branch.
+- [DataPilot application](https://github.com/Muneer148/AI_DataPilot/blob/feature/agent-review-mvp/app/main.py) and [development tests](https://github.com/Muneer148/AI_DataPilot/tree/feature/agent-review-mvp/tests) — development branch; academic team project.
+- [JARVIS implementation](https://github.com/Muneer148/JARVIS/tree/dev/jarvis-v1) and [tests](https://github.com/Muneer148/JARVIS/tree/dev/jarvis-v1/tests) — development branch.
+- [Tata Play capstone](https://github.com/Muneer148/tata-play-retention-support-copilot) and [tests](https://github.com/Muneer148/tata-play-retention-support-copilot/tree/main/tests) — synthetic data and mock LLM.
+
 ## Technical focus
 
 - **Programming:** Python, SQL
