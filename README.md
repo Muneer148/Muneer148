@@ -11,7 +11,7 @@ I build Python-based data and AI applications, with a focus on reliable workflow
 
 | Project | Focus |
 | --- | --- |
-| [AI DataPilot](https://github.com/Muneer148/AI_DataPilot) | Academic team project for data analytics, with a FastAPI backend and data-processing foundation. [Development branch](https://github.com/Muneer148/AI_DataPilot/tree/feature/agent-review-mvp). |
+| [AI DataPilot](https://github.com/Muneer148/AI_DataPilot) | Academic team project; the default branch contains a Python data loader, schema inference and tests. Broader agent and backend work is in development. [Development branch](https://github.com/Muneer148/AI_DataPilot/tree/feature/agent-review-mvp). |
 | [JARVIS](https://github.com/Muneer148/JARVIS) | Local-first AI assistant prototype using Ollama, tool routing and user approval. [Implementation](https://github.com/Muneer148/JARVIS/tree/dev/jarvis-v1). |
 | [Tata Play Retention & Support Copilot](https://github.com/Muneer148/tata-play-retention-support-copilot) | Academic capstone covering ETL, SQL, churn modelling and a mock-LLM support workflow. |
 
